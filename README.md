@@ -21,13 +21,14 @@ is no graphics card copy to wait for. It also reuses one Direct3D 11 device inst
 
 ## Install
 
-You need REFramework for Dragon's Dogma 2. Download the zip for your mod manager from the
-[Releases page](https://github.com/sirkanungorajat/DD2-in-game-vocation-long-stutter-fix/releases/latest). Turn off any older version
-of this mod first.
+You need REFramework for Dragon's Dogma 2. Download `SkillVideoDeviceCache-0.3.1-Fluffy.zip` from the
+[Releases page](https://github.com/sirkanungorajat/DD2-in-game-vocation-long-stutter-fix/releases/latest). The same zip works for
+Fluffy Mod Manager, Vortex and installing by hand. Turn off any older version of this mod first.
 
-- **Fluffy Mod Manager:** add `SkillVideoDeviceCache-0.3.1-Fluffy.zip` and enable it.
-- **Vortex:** install `SkillVideoDeviceCache-0.3.1-Vortex.zip`, enable it and deploy.
-- **By hand:** open the Vortex zip and copy its `reframework` folder into the game folder.
+- **Fluffy Mod Manager:** add the zip and enable it.
+- **Vortex:** install the zip and deploy. Vortex's Dragon's Dogma 2 support hands mods like this one to Fluffy Mod Manager,
+  so then enable it in Fluffy too.
+- **By hand:** open the zip and copy its `reframework` folder into the game folder. You can skip `modinfo.ini`.
 
 **Uninstall:** disable the mod in your mod manager, or delete the `SkillVideoDeviceCache` files from `reframework/plugins`.
 
@@ -76,5 +77,5 @@ pip install ziglang
 python build.py
 ```
 
-The DLL lands in `build/` and the zips in `dist/`. `python build.py --tests` also builds the test program. `tests/runtests.ps1`
+The DLL lands in `build/` and the mod zip in `dist/`. `python build.py --tests` also builds the test program. `tests/runtests.ps1`
 runs it with your own H.264 .mp4 files. No game files are included here.

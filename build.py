@@ -1,4 +1,4 @@
-"""Builds the plugin and the two mod-manager zips. Needs Python and Zig: pip install ziglang
+"""Builds the plugin and the mod zip (works with Fluffy, Vortex and by hand). Needs Python and Zig: pip install ziglang
 usage: python build.py [--tests]"""
 import os, subprocess, sys, zipfile
 
@@ -20,7 +20,7 @@ P = "reframework/plugins/"
 common = [("build/SkillVideoDeviceCache.dll", P + "SkillVideoDeviceCache.dll"),
           ("src/SkillVideoDeviceCache.ini", P + "SkillVideoDeviceCache.ini"),
           ("package/SkillVideoDeviceCache-README.txt", P + "SkillVideoDeviceCache-README.txt")]
-for kind, files in (("Fluffy", [("package/modinfo.ini", "modinfo.ini")] + common), ("Vortex", common)):
+for kind, files in (("Fluffy", [("package/modinfo.ini", "modinfo.ini")] + common),):
     out = f"dist/SkillVideoDeviceCache-{VERSION}-{kind}.zip"
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
         for src, name in files:
