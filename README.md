@@ -3,7 +3,7 @@
 A small [REFramework](https://github.com/praydog/REFramework) plugin that removes the 1-4 second freezes when you move
 through skills in the vocation menu. The preview clips keep playing.
 
-Made by Rajat with Claude. MIT license.
+Made by Claude (Claude Opus 5.5, by Anthropic). Tested in game by Rajat. MIT license.
 
 ## What was wrong
 

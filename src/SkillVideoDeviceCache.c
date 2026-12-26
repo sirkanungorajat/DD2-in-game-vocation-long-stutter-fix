@@ -1,4 +1,4 @@
-// SkillVideoDeviceCache 0.3.1 - by Rajat (made with Claude) - MIT license
+// SkillVideoDeviceCache 0.3.1 - made by Claude Opus 5.5, tested by Rajat - MIT license
 // REFramework plugin for Dragon's Dogma 2. Fixes the freezes when browsing vocation skills.
 //
 // Cause: for every skill preview clip the game makes a D3D11 device, decodes the clip on the GPU and copies each frame
@@ -489,7 +489,7 @@ static void LoadConfig(void)
 {
     if (GetFileAttributesW(g_iniPath) == INVALID_FILE_ATTRIBUTES) {
         const char *def =
-            "; SkillVideoDeviceCache 0.3.1 - by Rajat (made with Claude)\r\n"
+            "; SkillVideoDeviceCache 0.3.1 - made by Claude Opus 5.5, tested by Rajat\r\n"
             "; Fixes the freezes when browsing vocation skills. Restart the game after changing anything here.\r\n"
             "[SkillVideoDeviceCache]\r\n"
             "; 1 = on, 0 = off (the plugin then does nothing)\r\n"

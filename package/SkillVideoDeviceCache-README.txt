@@ -1,5 +1,5 @@
 Skill Video Device Cache 0.3.1 - Dragon's Dogma 2
-by Rajat (made with Claude) - MIT license
+made by Claude Opus 5.5, tested by Rajat - MIT license
 
 Fixes the 1-4 second freezes when browsing vocation skills. The skill previews keep playing.
 
