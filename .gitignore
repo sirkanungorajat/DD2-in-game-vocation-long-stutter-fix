@@ -1,0 +1,13 @@
+build/
+dist/
+*.dll
+*.exe
+*.lib
+*.pdb
+*.obj
+*.log
+*.zip
+# never commit game files
+*.pak
+*.mp4
+*.mov*
